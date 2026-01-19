@@ -1,0 +1,228 @@
+/* ==============================
+   GLOBAL THEME BIRU
+============================== */
+:root {
+    --primary-blue: #1e88e5;
+    --secondary-blue: #64b5f6;
+    --soft-blue: rgba(173, 216, 230, 0.35);
+    --dark-blue: #0d47a1;
+    --text-dark: #263238;
+}
+
+* {
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #f4f9ff;
+    color: var(--text-dark);
+}
+
+/* ==============================
+   NAVBAR
+============================== */
+.navbar {
+    background-color: rgba(30, 136, 229, 0.95) !important;
+    z-index: 999;
+}
+
+.navbar-brand,
+.navbar-nav .nav-link {
+    color: #ffffff !important;
+    font-weight: 500;
+}
+
+.navbar-nav .nav-link:hover {
+    color: var(--secondary-blue) !important;
+}
+
+/* ==============================
+   HERO SECTION
+============================== */
+#hero {
+    background: linear-gradient(
+        135deg,
+        var(--primary-blue),
+        var(--dark-blue)
+    );
+    position: relative;
+    overflow: hidden;
+}
+
+#hero h1,
+#hero p,
+#hero span {
+    color: #ffffff;
+}
+
+.button-lg-primary {
+    background-color: var(--secondary-blue);
+    color: #fff;
+    border: none;
+    padding: 12px 28px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.button-lg-primary:hover {
+    background-color: #ffffff;
+    color: var(--primary-blue);
+}
+
+/* ==============================
+   SECTION BACKGROUND
+============================== */
+#layanan,
+#berita,
+#search,
+#rekomendasi,
+#fitur,
+#poster {
+    background-color: #f4f9ff;
+}
+
+/* ==============================
+   CARD
+============================== */
+.card,
+.card-layanan {
+    border-radius: 14px;
+    border: none;
+    transition: 0.3s ease;
+}
+
+.card:hover,
+.card-layanan:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 30px rgba(30, 136, 229, 0.2);
+}
+
+.card h3,
+.card h4 {
+    color: var(--dark-blue);
+}
+
+/* ==============================
+   ICON CIRCLE
+============================== */
+.circle-icon {
+    width: 80px;
+    height: 80px;
+    background-color: var(--soft-blue);
+    border-radius: 50%;
+}
+
+/* ==============================
+   BUTTON
+============================== */
+.button-primary,
+.button__kost,
+.button-fitur {
+    background-color: var(--primary-blue);
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 22px;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.button-primary:hover,
+.button__kost:hover,
+.button-fitur:hover {
+    background-color: var(--dark-blue);
+}
+
+/* ==============================
+   BADGE / KOTA
+============================== */
+.kota {
+    background-color: var(--secondary-blue);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* ==============================
+   SEARCH
+============================== */
+.input__search {
+    border-radius: 8px;
+    border: 1px solid var(--secondary-blue);
+}
+
+.input__search:focus {
+    box-shadow: 0 0 0 0.2rem rgba(30, 136, 229, 0.25);
+}
+
+/* ==============================
+   PROMO & CAROUSEL
+============================== */
+.carousel img {
+    border-radius: 12px;
+}
+
+/* ==============================
+   AREA POPULER
+============================== */
+#fitur .card {
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+#fitur .card-title {
+    background-color: rgba(13, 71, 161, 0.6);
+    color: #ffffff;
+}
+
+/* ==============================
+   VIDEO
+============================== */
+.youtube {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* ==============================
+   ABOUT
+============================== */
+.bg__about {
+    background-color: #e3f2fd !important;
+}
+
+/* ==============================
+   FOOTER
+============================== */
+#contact,
+footer {
+    background-color: var(--dark-blue);
+    color: #ffffff;
+}
+
+#contact a,
+footer a {
+    color: #bbdefb;
+    text-decoration: none;
+}
+
+#contact a:hover,
+footer a:hover {
+    color: #ffffff;
+}
+
+.icon__footer,
+.icon__contact {
+    background-color: #ffffff;
+}
+
+/* ==============================
+   SCROLL UP
+============================== */
+.scrollup {
+    background-color: var(--primary-blue);
+    color: #ffffff;
+    border-radius: 50%;
+}
+
+.scrollup:hover {
+    background-color: var(--dark-blue);
+}
